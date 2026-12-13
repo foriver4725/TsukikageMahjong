@@ -1,7 +1,11 @@
 # TsukikageMahjong
 『月影麻雀』ー GPT-6.3 Astra で試作させたブラウザ麻雀ゲーム
 
-[月影麻雀.html](./月影麻雀.html) をブラウザで開くと、そのまま遊べます。必要な素材をすべて埋め込んでいるため、このファイルだけを移動しても動作します。
+## [月影麻雀をブラウザで遊ぶ](https://foriver4725.github.io/TsukikageMahjong/)
+
+上のリンクから、インストール不要で対局設定画面を開けます。
+
+オフラインで遊ぶには、[単体版のHTMLをダウンロード](https://github.com/foriver4725/TsukikageMahjong/raw/refs/heads/main/%E6%9C%88%E5%BD%B1%E9%BA%BB%E9%9B%80.html)し、保存した「月影麻雀.html」をブラウザで開いてください。画像や音、フォントはすべてこのファイルに含まれています。
 
 ## 遊び方
 
